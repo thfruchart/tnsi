@@ -1,5 +1,5 @@
 # [Pratique de la programmation en Python](https://pratique.forge.apps.education.fr/algo/)
-- [podium](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/tnsi/main/pratique/Podium.ipynb)
+- [podium](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/tnsi/main/pratique/Podium.ipynb) => [CORR](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/tnsi/main/pratique/Podium_CORR.ipynb)
 ### Parcours de listes, dictionnaires
 - [dictionnaire des valeurs extrêmes](https://pratique.forge.apps.education.fr/algo/20-balai/40-dict/32-dict_extremes/)
 - [première occurrence](https://pratique.forge.apps.education.fr/algo/20-balai/10-list_r/11-ind_prem_occ/)
