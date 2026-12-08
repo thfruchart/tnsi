@@ -7,3 +7,5 @@
 - [dictionnaire d'occurrences](https://pratique.forge.apps.education.fr/algo/20-balai/40-dict/45-dico_occurrences/)
 - [soleil couchant](https://pratique.forge.apps.education.fr/algo/20-balai/10-list_r/15-soleil_couchant/)
 - [dénivelé positif cumulé](https://pratique.forge.apps.education.fr/algo/20-balai/10-list_r/18-deniv_pos/)
+- [la liste est-elle triée ?](https://pratique.forge.apps.education.fr/algo/20-balai/10-list_r/30-est_trie/)
+- [Valeur maximale (avec des None)](https://pratique.forge.apps.education.fr/algo/20-balai/10-list_r/50-maxinone/)
