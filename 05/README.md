@@ -1,5 +1,5 @@
 # Gestion des processus par le système d'exploitation
-* [test.py](https://raw.githubusercontent.com/thfruchart/src-tnsi/refs/heads/main/05/test.py)
+* [test.py](test.py)
 
 ### [Lien vers cours en ligne](https://www.monlyceenumerique.fr/nsi_terminale/arse/a2_systeme_exploitation.php#2)
 
