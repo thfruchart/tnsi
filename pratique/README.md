@@ -9,3 +9,6 @@
 - [dénivelé positif cumulé](https://pratique.forge.apps.education.fr/algo/20-balai/10-list_r/18-deniv_pos/)
 - [la liste est-elle triée ?](https://pratique.forge.apps.education.fr/algo/20-balai/10-list_r/30-est_trie/)
 - [Valeur maximale (avec des None)](https://pratique.forge.apps.education.fr/algo/20-balai/10-list_r/50-maxinone/)
+## En vue de l'épreuve pratique du BAC
+- [marées](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/refs/heads/main/EP/Training_maree.ipynb)
+- [formule chimique](https://notebook.basthon.fr/?from=https://raw.githubusercontent.com/thfruchart/src-tnsi/refs/heads/main/EP/FormuleChimique.ipynb)
